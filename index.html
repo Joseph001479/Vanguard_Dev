@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Vanguard DEV | Soluções Digitais Premium</title>
+    
+    <!-- Fonts Premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BACKGROUND NOISE -->
+    <div class="noise"></div>
+    
+    <!-- BARRA DE PROGRESSO -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- HEADER CORRIGIDO -->
+    <header id="header">
+        <div class="header-background"></div>
+        <div class="header-glow"></div>
+        
+        <div class="container header-content">
+            <!-- LOGO - MAIOR E SEM BORDA -->
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="Vanguard DEV" class="logo-img">
+            </a>
+            
+            <!-- MENU TOGGLE PARA MOBILE -->
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <!-- NAVEGAÇÃO -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Início</a>
+                <a href="#services" class="nav-link">Serviços</a>
+                <a href="#solutions" class="nav-link">Soluções</a>
+                <a href="#portfolio" class="nav-link">Portfólio</a>
+                <a href="#contact" class="nav-link">Contato</a>
+                
+                <!-- BOTÃO PREMIUM NO MENU MOBILE -->
+                <a href="#contact" class="btn-premium mobile-only">Consultoria Gratuita</a>
+            </nav>
+            
+            <!-- BOTÃO PREMIUM PARA DESKTOP -->
+            <a href="#contact" class="btn-premium desktop-only">Consultoria Gratuita</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge">✦ Excellence in Development</span>
+                    <h1 class="hero-title">
+                        Transformando<br>
+                        <span class="gradient-text">Ideias em</span><br>
+                        Experiências Digitais
+                    </h1>
+                    <p class="hero-description">
+                        Desenvolvimento premium de aplicativos, sites e sistemas personalizados para restaurantes. Tecnologia de ponta para seu negócio decolar.
+                    </p>
+                    <a href="#contact" class="btn-premium">Iniciar Projeto</a>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Projetos Entregues</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Clientes Satisfeitos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Suporte</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="floating-card">
+                        <i class="fas fa-code" style="color: var(--primary); font-size: 24px;"></i>
+                        <h3 style="margin: 15px 0;">Sistema em Destaque</h3>
+                        <div class="code-snippet">
+                            <span style="color: #EC4899;">class</span> <span style="color: #7C3AED;">RestaurantSystem</span> {<br>
+                            &nbsp;&nbsp;<span style="color: #EC4899;">constructor</span>() {<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #7C3AED;">this</span>.orders = [];<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #7C3AED;">this</span>.menu = <span style="color: #EC4899;">new</span> Menu();<br>
+                            &nbsp;&nbsp;}<br>
+                            }
+                        </div>
+                        <p style="opacity: 0.6; font-size: 14px;">Sistema de pedidos em tempo real</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">✦ O QUE FAZEMOS</div>
+                <h2 class="section-title">Soluções <span class="gradient-text">Premium</span></h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Aplicativos</h3>
+                    <p class="service-description">Apps nativos e híbridos com performance excepcional e design inovador.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> iOS e Android</li>
+                        <li><i class="fas fa-check"></i> UI/UX Premium</li>
+                        <li><i class="fas fa-check"></i> Tempo real</li>
+                        <li><i class="fas fa-check"></i> Analytics</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">Sites e Sistemas</h3>
+                    <p class="service-description">Plataformas web completas com as mais avançadas tecnologias do mercado.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Performance máxima</li>
+                        <li><i class="fas fa-check"></i> SEO otimizado</li>
+                        <li><i class="fas fa-check"></i> Painel administrativo</li>
+                        <li><i class="fas fa-check"></i> API exclusiva</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="service-title">Gestão Restaurantes</h3>
+                    <p class="service-description">Ecossistema completo para gestão de estabelecimentos alimentícios.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Cardápio digital</li>
+                        <li><i class="fas fa-check"></i> Delivery integrado</li>
+                        <li><i class="fas fa-check"></i> Gestão de mesas</li>
+                        <li><i class="fas fa-check"></i> Relatórios</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTIONS SECTION -->
+    <section class="solutions" id="solutions">
+        <div class="solutions-background"></div>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">✦ ESPECIALIDADES</div>
+                <h2 class="section-title">Soluções para <span class="gradient-text">Restaurantes</span></h2>
+            </div>
+            
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-pizza-slice"></i>
+                    </div>
+                    <h3 class="solution-name">Pizzaria</h3>
+                    <p style="opacity: 0.6;">Sistema completo com controle de sabores, bordas e delivery</p>
+                    <span class="solution-tag">Delivery</span>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-hamburger"></i>
+                    </div>
+                    <h3 class="solution-name">Hambúrgueria</h3>
+                    <p style="opacity: 0.6;">Gestão de pedidos rápidos, combos e autoatendimento</p>
+                    <span class="solution-tag">Fast Food</span>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <h3 class="solution-name">Churrascaria</h3>
+                    <p style="opacity: 0.6;">Controle de rodízio, reservas e comandas digitais</p>
+                    <span class="solution-tag">Rodízio</span>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <i class="fas fa-utensil-spoon"></i>
+                    </div>
+                    <h3 class="solution-name">Restaurante</h3>
+                    <p style="opacity: 0.6;">Sistema completo para qualquer estilo de restaurante</p>
+                    <span class="solution-tag">Completo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">✦ PORTFÓLIO</div>
+                <h2 class="section-title">Projetos <span class="gradient-text">Recentes</span></h2>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Card 1 - Burger House -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="images/burger-house.jpg" 
+                             alt="Burger House App" 
+                             class="portfolio-img"
+                             loading="lazy">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Delivery App</div>
+                        <h3 class="portfolio-title">Burger House</h3>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">React Native</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 - Pizza Express -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="images/pizza-express.jpg" 
+                             alt="Pizza Express System" 
+                             class="portfolio-img"
+                             loading="lazy">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Sistema Web</div>
+                        <h3 class="portfolio-title">Pizza Express</h3>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 3 - Grill House -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="images/grill-house.jpg" 
+                             alt="Grill House Management" 
+                             class="portfolio-img"
+                             loading="lazy">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="portfolio-category">Gestão</div>
+                        <h3 class="portfolio-title">Grill House</h3>
+                        <div class="portfolio-tech">
+                            <span class="tech-badge">Vue.js</span>
+                            <span class="tech-badge">Laravel</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <span class="badge">✦ VAMOS CRIAR ALGO INCRÍVEL</span>
+                <h2 class="contact-title">Transforme seu <span class="gradient-text">negócio</span> hoje</h2>
+                <p class="contact-description">
+                    Conte sua ideia e receba uma consultoria gratuita sobre a melhor solução para seu estabelecimento.
+                </p>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" class="form-input" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" id="email" name="email" placeholder="Seu e-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-input" id="whatsapp" name="whatsapp" placeholder="Seu WhatsApp" required>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-input" id="tipo_negocio" name="tipo_negocio" required>
+                            <option value="" disabled selected>Tipo de negócio</option>
+                            <option value="pizzaria">Pizzaria</option>
+                            <option value="hamburgueria">Hambúrgueria</option>
+                            <option value="churrascaria">Churrascaria</option>
+                            <option value="restaurante">Restaurante</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" id="projeto" name="projeto" placeholder="Conte sobre seu projeto..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-premium" style="width: 100%;">Solicitar Consultoria</button>
+                </form>
+                
+                <div class="contact-info-grid">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <p>(83) 9 9692-4986</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="far fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>E-mail</h4>
+                            <p>jsdev.program@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <i class="far fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Atendimento</h4>
+                            <p>Seg - Sex, 9h às 18h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="Vanguard DEV" class="logo-img">
+            </a>
+            <p class="copyright">© 2026 Vanguard Dev. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/josephh_franklin?igsh=MWVudjJoNGdpbnA1dg==" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/js-dev-016b7b3b5
+
+" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
